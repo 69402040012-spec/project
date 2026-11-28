@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ร้านข้าวหอมบ้านนา จำหน่ายข้าวสารคุณภาพ">
+    <title>ร้านข้าวหอมบ้านนา</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌾 ร้านข้าวหอมบ้านนา</h1>
+    <p>ข้าวดีทุกมื้อ ส่งตรงถึงบ้าน</p>
+
+    <nav aria-label="เมนูหลัก">
+        <ul>
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="#products">สินค้า</a></li>
+            <li><a href="order.html">สั่งซื้อสินค้า</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <h2>เกี่ยวกับร้านข้าวหอมบ้านนา</h2>
+        <p>
+            ร้านข้าวหอมบ้านนาเป็นร้านจำหน่ายข้าวสาร
+            มีข้าวให้เลือกหลากหลายประเภท
+            ลูกค้าสามารถดูรายละเอียดสินค้าและราคา
+            ก่อนตัดสินใจสั่งซื้อได้อย่างสะดวก
+        </p>
+    </section>
+
+    <!-- ปุ่มเลือกกลุ่มข้าว -->
+    <section>
+        <h2>เลือกกลุ่มข้าว</h2>
+
+        <div class="rice-list">
+
+            <button type="button" class="rice-btn"
+                    onclick="selectRiceGroup('health')">
+                🌿 ข้าวเพื่อสุขภาพ
+            </button>
+
+            <button type="button" class="rice-btn"
+                    onclick="selectRiceGroup('white')">
+                🌾 ข้าวเจ้า
+            </button>
+
+            <button type="button" class="rice-btn"
+                    onclick="selectRiceGroup('all')">
+                🛒 สินค้าทั้งหมด
+            </button>
+
+        </div>
+    </section>
+
+    <!-- รายการสินค้า -->
+    <section id="products">
+
+        <h2 id="products-title">สินค้าแนะนำ</h2>
+
+        <div class="product-container">
+
+            <!-- ข้าวหอมมะลิ -->
+            <article class="product" data-group="white">
+                <img src="images/p1-400.jpg"
+                     alt="ข้าวหอมมะลิ">
+
+                <h3>ข้าวหอมมะลิ</h3>
+                <p>ข้าวหอม นุ่ม เหมาะสำหรับรับประทานทุกมื้อ</p>
+                <p class="price">5 กก. ราคา 185 บาท</p>
+
+                <a href="order.html?product=jasmine">
+                    สั่งซื้อสินค้า
+                </a>
+            </article>
+
+            <!-- ข้าวไรซ์เบอร์รี่ -->
+            <article class="product" data-group="health">
+                <img src="images/p2-400.jpg"
+                     alt="ข้าวไรซ์เบอร์รี่">
+
+                <h3>ข้าวไรซ์เบอร์รี่</h3>
+                <p>ข้าวสีม่วงเข้ม เหมาะสำหรับผู้ที่ชื่นชอบข้าวกล้อง</p>
+                <p class="price">5 กก. ราคา 245 บาท</p>
+
+                <a href="order.html?product=berry">
+                    สั่งซื้อสินค้า
+                </a>
+            </article>
+
+            <!-- ข้าวกล้อง -->
+            <article class="product" data-group="health">
+                <img src="images/p3-400.jpg"
+                     alt="ข้าวกล้อง">
+
+                <h3>ข้าวกล้อง</h3>
+                <p>ข้าวกล้อง ทางเลือกสำหรับคนรักสุขภาพ</p>
+                <p class="price">5 กก. ราคา 200 บาท</p>
+
+                <a href="order.html?product=brown">
+                    สั่งซื้อสินค้า
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>จัดส่งทั่วไทย</h2>
+        <p>ค่าจัดส่ง 40 บาทต่อการสั่งซื้อ</p>
+    </section>
+
+</main>
+
+<footer>
+    <h3>ร้านข้าวหอมบ้านนา</h3>
+
+    <address>
+        ร้านจำหน่ายข้าวสาร<br>
+        โทรศัพท์: 034556109<br>
+        ที่อยู่: 1 หมู่ 5 ตำบลหนองหญ้า
+        อำเภอเมือง จังหวัดกาญจนบุรี 71000<br>
+
+        <a href="https://www.google.com/maps/place/%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5%E0%B8%81%E0%B8%B2%E0%B8%8D%E0%B8%88%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5/@13.9865416,99.4648506,17z"
+           target="_blank"
+           rel="noopener">
+           ดูแผนที่ร้าน
+        </a>
+    </address>
+</footer>
+
+<!-- JavaScript สำหรับเลือกกลุ่มข้าว -->
+<script>
+function selectRiceGroup(group) {
+
+    const products = document.querySelectorAll('.product');
+    const title = document.getElementById('products-title');
+
+    products.forEach(function(item) {
+
+        if (group === 'all') {
+            item.style.display = '';
+        }
+        else if (item.dataset.group === group) {
+            item.style.display = '';
+        }
+        else {
+            item.style.display = 'none';
+        }
+
+    });
+
+    if (group === 'health') {
+        title.textContent = '🌿 ข้าวเพื่อสุขภาพ';
+    }
+    else if (group === 'white') {
+        title.textContent = '🌾 ข้าวเจ้า';
+    }
+    else {
+        title.textContent = '🛒 สินค้าทั้งหมด';
+    }
+
+    // เลื่อนหน้าจอไปยังรายการสินค้า
+    document.getElementById('products')
+        .scrollIntoView({behavior: 'smooth'});
+}
+</script>
+
+</body>
+</html>
