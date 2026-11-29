@@ -47,7 +47,7 @@
 
             <button type="button" class="rice-btn"
                     onclick="selectRiceGroup('white')">
-                🌾 ข้าวเจ้า
+                🌾 ข้าวจ้าว
             </button>
 
             <button type="button" class="rice-btn"
@@ -67,12 +67,12 @@
 
             <!-- ข้าวหอมมะลิ -->
             <article class="product" data-group="white">
-                <img src="images/p1-400.jpg"
-                     alt="ข้าวหอมมะลิ">
+                <img src="images/p1-400.jpg"width="400" height="300">
+                    
 
                 <h3>ข้าวหอมมะลิ</h3>
                 <p>ข้าวหอม นุ่ม เหมาะสำหรับรับประทานทุกมื้อ</p>
-                <p class="price">5 กก. ราคา 185 บาท</p>
+                <p <data value="185">5 กก. ราคา 185 บาท</p>
 
                 <a href="order.html?product=jasmine">
                     สั่งซื้อสินค้า
@@ -81,12 +81,12 @@
 
             <!-- ข้าวไรซ์เบอร์รี่ -->
             <article class="product" data-group="health">
-                <img src="images/p2-400.jpg"
-                     alt="ข้าวไรซ์เบอร์รี่">
+                <img src="images/p2-400.jpg"width="400" height="300">
+                    
 
                 <h3>ข้าวไรซ์เบอร์รี่</h3>
                 <p>ข้าวสีม่วงเข้ม เหมาะสำหรับผู้ที่ชื่นชอบข้าวกล้อง</p>
-                <p class="price">5 กก. ราคา 245 บาท</p>
+                <p <data value="245">5 กก. ราคา 245 บาท</p>
 
                 <a href="order.html?product=berry">
                     สั่งซื้อสินค้า
@@ -95,12 +95,12 @@
 
             <!-- ข้าวกล้อง -->
             <article class="product" data-group="health">
-                <img src="images/p3-400.jpg"
-                     alt="ข้าวกล้อง">
+                <img src="images/p3-400.jpg"width="400" height="300">
+                    
 
                 <h3>ข้าวกล้อง</h3>
                 <p>ข้าวกล้อง ทางเลือกสำหรับคนรักสุขภาพ</p>
-                <p class="price">5 กก. ราคา 200 บาท</p>
+                <p <data value="200">5 กก. ราคา 200 บาท</p>
 
                 <a href="order.html?product=brown">
                     สั่งซื้อสินค้า
@@ -117,22 +117,18 @@
 
 </main>
 
-<footer>
-    <h3>ร้านข้าวหอมบ้านนา</h3>
-
+  <!-- ส่วนท้าย: ข้อมูลติดต่อ -->
+  <footer id="contact">
     <address>
-        ร้านจำหน่ายข้าวสาร<br>
-        โทรศัพท์: 034556109<br>
-        ที่อยู่: 1 หมู่ 5 ตำบลหนองหญ้า
-        อำเภอเมือง จังหวัดกาญจนบุรี 71000<br>
-
-        <a href="https://www.google.com/maps/place/%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5%E0%B8%81%E0%B8%B2%E0%B8%8D%E0%B8%88%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5/@13.9865416,99.4648506,17z"
-           target="_blank"
-           rel="noopener">
-           ดูแผนที่ร้าน
-        </a>
+      ร้านข้าวหอมบ้านนา อ.เมืองกาญจนบุรี จ.กาญจนบุรี<br>
+      โทร <a href="tel:034556109">034556109</a><br>
+      <a href="https://maps.google.com/?q=13.986801855106862, 99.46485059538288">ดูแผนที่ร้าน</a>
     </address>
-</footer>
+    <p><small>&copy; 2569 ร้านข้าวหอมบ้านนา</small></p>
+  </footer>
+</body>
+</html>
+
 
 <!-- JavaScript สำหรับเลือกกลุ่มข้าว -->
 <script>

@@ -80,7 +80,7 @@ document.addEventListener("DOMContentLoaded", function() {
     </select>
 
    <label for="product">เลือกชนิดข้าว</label>
-<select id="product" name="product" required disabled>
+<select id="product" name="product" required>
     <option value="">-- กรุณาเลือกกลุ่มข้าวก่อน --</option>
 </select>
        
@@ -102,7 +102,7 @@ document.addEventListener("DOMContentLoaded", function() {
                    placeholder="กรอกเบอร์โทรศัพท์"
                    autocomplete="tel"
                    inputmode="tel"
-                   pattern="[0-9]{9,10}"
+                   pattern="0[0-9]{8,9}"
                    title="กรุณากรอกตัวเลข 9-10 หลัก"
                    required>
 
